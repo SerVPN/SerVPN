@@ -1,0 +1,6 @@
+{
+  "alg": "ed25519",
+  "key_id": "89f60845203b3b21",
+  "payload": "eyJ2ZXJzaW9uIjoxLCJpc3N1ZWRfYXQiOjE3OTY2NTY0NjMsImV4cGlyZXNfYXQiOjE4MDQ0MzI0NjMsImFwaV91cmxzIjpbImh0dHBzOi8vYXBpLm1lZGlhcGludC5jb206ODQ0MyJdLCJ1cGRhdGVfcmVwb3MiOlsiU2VyVlBOL1NlclZQTiJdLCJtaXJyb3JfdXJscyI6W10sImtleV9pZCI6Ijg5ZjYwODQ1MjAzYjNiMjEifQ==",
+  "sig": "lGhe5o1klAxkq6HGwAx8lloAx0ALyV1kpvkij6Jdm39PgpQZfnb/sOemYZFSXwjvI02IN89R33DfAeatVpFLCQ=="
+}
